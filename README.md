@@ -217,16 +217,12 @@ Potential improvements for production deployment:
    - Role-based access control
    - Data encryption
 
-## 📝 License
+##  License
 
 This project uses the IBM HR Analytics Attrition Dataset, which is publicly available for educational and research purposes.
 
-## 👨‍💻 Author
 
-**Senior Machine Learning Engineer**  
-Date: February 2026
-
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - IBM Watson Analytics for the HR dataset
 - Streamlit for the amazing web framework
